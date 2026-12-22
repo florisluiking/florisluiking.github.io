@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Cup 2026 simulator · Floris Luiking</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="layout">
+    <main class="content">
+      <div class="inner page">
+        <a class="back" href="../index.html">← Floris Luiking</a>
+        <h1 style="margin-top:28px">World Cup 2026 simulator</h1>
+        <p class="meta">Personal project</p>
+<p>A Monte Carlo simulator for the 2026 FIFA World Cup that estimates each team's chances of advancing through the group stage of the tournament. The goal was to detect arbitrage and mispricings in low-liquidity prediction markets.</p>
+<h2>How it works</h2>
+<ul>
+  <li>Use high-liquidity prediction markets as input data, i.e. the probabilities of individual match outcomes.</li>
+  <li>Treat this data from high-liquidity markets as the 'ground truth': if it does not match observed prices in low-liquidity markets, one of the two is wrong.</li>
+  <li>Turning the probabilities of individual matches into group stage advancement probabilities requires assumptions about the distribution of goal scoring. I extensively tested various assumptions, used Monte Carlo simulation to generate the final probabilities, and used the outputs of all models before trading.</li>
+</ul>
+
+        <div class="tags"><span>Monte Carlo</span><span>Sports modelling</span><span>Python</span></div>
+        <footer><a href="mailto:florisluiking@gmail.com">Questions? Email me</a></footer>
+      </div>
+    </main>
+    <aside class="panel" aria-hidden="true"><canvas id="bm"></canvas></aside>
+  </div>
+  <script src="../bm.js"></script>
+</body>
+</html>
